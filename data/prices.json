@@ -1,150 +1,296 @@
 {
-  "updated": "2026-12-14T08:40:37.008294",
+  "updated": "2026-12-15T14:45:31.535229",
   "prices": {
-    "2026-12-14": {
+    "2026-12-15": {
       "00-00": {
-        "date": "2026-12-14T00:00:00+02:00",
-        "price": 212.77,
+        "date": "2026-12-15T00:00:00+02:00",
+        "price": 220.2,
         "is-cheap": false,
         "source": "PVPC"
       },
       "01-01": {
-        "date": "2026-12-14T01:00:00+02:00",
-        "price": 189.59,
+        "date": "2026-12-15T01:00:00+02:00",
+        "price": 199.81,
         "is-cheap": false,
         "source": "PVPC"
       },
       "02-02": {
-        "date": "2026-12-14T02:00:00+02:00",
-        "price": 183.16,
+        "date": "2026-12-15T02:00:00+02:00",
+        "price": 195.79,
         "is-cheap": false,
         "source": "PVPC"
       },
       "03-03": {
-        "date": "2026-12-14T03:00:00+02:00",
-        "price": 181.61,
+        "date": "2026-12-15T03:00:00+02:00",
+        "price": 189.5,
         "is-cheap": false,
         "source": "PVPC"
       },
       "04-04": {
-        "date": "2026-12-14T04:00:00+02:00",
-        "price": 181.77,
+        "date": "2026-12-15T04:00:00+02:00",
+        "price": 188.98,
         "is-cheap": false,
         "source": "PVPC"
       },
       "05-05": {
-        "date": "2026-12-14T05:00:00+02:00",
-        "price": 183.39,
+        "date": "2026-12-15T05:00:00+02:00",
+        "price": 193.03,
         "is-cheap": false,
         "source": "PVPC"
       },
       "06-06": {
-        "date": "2026-12-14T06:00:00+02:00",
-        "price": 204.72,
+        "date": "2026-12-15T06:00:00+02:00",
+        "price": 209.13,
         "is-cheap": false,
         "source": "PVPC"
       },
       "07-07": {
-        "date": "2026-12-14T07:00:00+02:00",
-        "price": 234.18,
+        "date": "2026-12-15T07:00:00+02:00",
+        "price": 240.73,
         "is-cheap": false,
         "source": "PVPC"
       },
       "08-08": {
-        "date": "2026-12-14T08:00:00+02:00",
-        "price": 292.07,
+        "date": "2026-12-15T08:00:00+02:00",
+        "price": 277.44,
         "is-cheap": false,
         "source": "PVPC"
       },
       "09-09": {
-        "date": "2026-12-14T09:00:00+02:00",
-        "price": 251.05,
+        "date": "2026-12-15T09:00:00+02:00",
+        "price": 216.97,
         "is-cheap": false,
         "source": "PVPC"
       },
       "10-10": {
-        "date": "2026-12-14T10:00:00+02:00",
-        "price": 299.16,
+        "date": "2026-12-15T10:00:00+02:00",
+        "price": 271.52,
         "is-cheap": false,
         "source": "PVPC"
       },
       "11-11": {
-        "date": "2026-12-14T11:00:00+02:00",
-        "price": 262.96,
+        "date": "2026-12-15T11:00:00+02:00",
+        "price": 258.45,
         "is-cheap": false,
         "source": "PVPC"
       },
       "12-12": {
-        "date": "2026-12-14T12:00:00+02:00",
-        "price": 255.68,
+        "date": "2026-12-15T12:00:00+02:00",
+        "price": 249.79,
         "is-cheap": false,
         "source": "PVPC"
       },
       "13-13": {
-        "date": "2026-12-14T13:00:00+02:00",
-        "price": 248.26,
+        "date": "2026-12-15T13:00:00+02:00",
+        "price": 245.43,
         "is-cheap": false,
         "source": "PVPC"
       },
       "14-14": {
-        "date": "2026-12-14T14:00:00+02:00",
-        "price": 178.76,
+        "date": "2026-12-15T14:00:00+02:00",
+        "price": 179.42,
         "is-cheap": false,
         "source": "PVPC"
       },
       "15-15": {
-        "date": "2026-12-14T15:00:00+02:00",
-        "price": 200.78,
+        "date": "2026-12-15T15:00:00+02:00",
+        "price": 193.66,
         "is-cheap": false,
         "source": "PVPC"
       },
       "16-16": {
-        "date": "2026-12-14T16:00:00+02:00",
-        "price": 229.93,
+        "date": "2026-12-15T16:00:00+02:00",
+        "price": 217.9,
         "is-cheap": false,
         "source": "PVPC"
       },
       "17-17": {
-        "date": "2026-12-14T17:00:00+02:00",
-        "price": 269.0,
+        "date": "2026-12-15T17:00:00+02:00",
+        "price": 265.91,
         "is-cheap": false,
         "source": "PVPC"
       },
       "18-18": {
-        "date": "2026-12-14T18:00:00+02:00",
-        "price": 360.14,
+        "date": "2026-12-15T18:00:00+02:00",
+        "price": 357.81,
         "is-cheap": false,
         "source": "PVPC"
       },
       "19-19": {
-        "date": "2026-12-14T19:00:00+02:00",
-        "price": 361.79,
+        "date": "2026-12-15T19:00:00+02:00",
+        "price": 357.29,
         "is-cheap": false,
         "source": "PVPC"
       },
       "20-20": {
-        "date": "2026-12-14T20:00:00+02:00",
-        "price": 386.54,
+        "date": "2026-12-15T20:00:00+02:00",
+        "price": 368.75,
         "is-cheap": false,
         "source": "PVPC"
       },
       "21-21": {
-        "date": "2026-12-14T21:00:00+02:00",
-        "price": 374.56,
+        "date": "2026-12-15T21:00:00+02:00",
+        "price": 347.19,
         "is-cheap": false,
         "source": "PVPC"
       },
       "22-22": {
-        "date": "2026-12-14T22:00:00+02:00",
-        "price": 265.93,
+        "date": "2026-12-15T22:00:00+02:00",
+        "price": 237.74,
         "is-cheap": false,
         "source": "PVPC"
       },
       "23-23": {
-        "date": "2026-12-14T23:00:00+02:00",
-        "price": 236.5,
+        "date": "2026-12-15T23:00:00+02:00",
+        "price": 242.46,
         "is-cheap": false,
         "source": "PVPC"
+      }
+    },
+    "2026-12-16": {
+      "00-00": {
+        "date": "2026-12-16T00:00:00+02:00",
+        "price": 200.9575,
+        "is-cheap": false,
+        "source": "Precio mercado spot"
+      },
+      "01-01": {
+        "date": "2026-12-16T01:00:00+02:00",
+        "price": 188.435,
+        "is-cheap": false,
+        "source": "Precio mercado spot"
+      },
+      "02-02": {
+        "date": "2026-12-16T02:00:00+02:00",
+        "price": 178.2575,
+        "is-cheap": false,
+        "source": "Precio mercado spot"
+      },
+      "03-03": {
+        "date": "2026-12-16T03:00:00+02:00",
+        "price": 173.6475,
+        "is-cheap": false,
+        "source": "Precio mercado spot"
+      },
+      "04-04": {
+        "date": "2026-12-16T04:00:00+02:00",
+        "price": 170.46,
+        "is-cheap": false,
+        "source": "Precio mercado spot"
+      },
+      "05-05": {
+        "date": "2026-12-16T05:00:00+02:00",
+        "price": 173.8725,
+        "is-cheap": false,
+        "source": "Precio mercado spot"
+      },
+      "06-06": {
+        "date": "2026-12-16T06:00:00+02:00",
+        "price": 187.275,
+        "is-cheap": false,
+        "source": "Precio mercado spot"
+      },
+      "07-07": {
+        "date": "2026-12-16T07:00:00+02:00",
+        "price": 220.6475,
+        "is-cheap": false,
+        "source": "Precio mercado spot"
+      },
+      "08-08": {
+        "date": "2026-12-16T08:00:00+02:00",
+        "price": 229.1975,
+        "is-cheap": false,
+        "source": "Precio mercado spot"
+      },
+      "09-09": {
+        "date": "2026-12-16T09:00:00+02:00",
+        "price": 206.415,
+        "is-cheap": false,
+        "source": "Precio mercado spot"
+      },
+      "10-10": {
+        "date": "2026-12-16T10:00:00+02:00",
+        "price": 188.4525,
+        "is-cheap": false,
+        "source": "Precio mercado spot"
+      },
+      "11-11": {
+        "date": "2026-12-16T11:00:00+02:00",
+        "price": 171.8525,
+        "is-cheap": false,
+        "source": "Precio mercado spot"
+      },
+      "12-12": {
+        "date": "2026-12-16T12:00:00+02:00",
+        "price": 166.73,
+        "is-cheap": false,
+        "source": "Precio mercado spot"
+      },
+      "13-13": {
+        "date": "2026-12-16T13:00:00+02:00",
+        "price": 175.655,
+        "is-cheap": false,
+        "source": "Precio mercado spot"
+      },
+      "14-14": {
+        "date": "2026-12-16T14:00:00+02:00",
+        "price": 178.7025,
+        "is-cheap": false,
+        "source": "Precio mercado spot"
+      },
+      "15-15": {
+        "date": "2026-12-16T15:00:00+02:00",
+        "price": 191.55,
+        "is-cheap": false,
+        "source": "Precio mercado spot"
+      },
+      "16-16": {
+        "date": "2026-12-16T16:00:00+02:00",
+        "price": 208.2425,
+        "is-cheap": false,
+        "source": "Precio mercado spot"
+      },
+      "17-17": {
+        "date": "2026-12-16T17:00:00+02:00",
+        "price": 228.2275,
+        "is-cheap": false,
+        "source": "Precio mercado spot"
+      },
+      "18-18": {
+        "date": "2026-12-16T18:00:00+02:00",
+        "price": 228.415,
+        "is-cheap": false,
+        "source": "Precio mercado spot"
+      },
+      "19-19": {
+        "date": "2026-12-16T19:00:00+02:00",
+        "price": 228.225,
+        "is-cheap": false,
+        "source": "Precio mercado spot"
+      },
+      "20-20": {
+        "date": "2026-12-16T20:00:00+02:00",
+        "price": 230.475,
+        "is-cheap": false,
+        "source": "Precio mercado spot"
+      },
+      "21-21": {
+        "date": "2026-12-16T21:00:00+02:00",
+        "price": 226.71,
+        "is-cheap": false,
+        "source": "Precio mercado spot"
+      },
+      "22-22": {
+        "date": "2026-12-16T22:00:00+02:00",
+        "price": 217.075,
+        "is-cheap": false,
+        "source": "Precio mercado spot"
+      },
+      "23-23": {
+        "date": "2026-12-16T23:00:00+02:00",
+        "price": 191.2875,
+        "is-cheap": false,
+        "source": "Precio mercado spot"
       }
     }
   }
